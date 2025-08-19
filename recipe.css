@@ -1,0 +1,35 @@
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #fafafa;
+            line-height: 1.6;
+        }
+        article{
+            display: flex;
+        }
+       
+
+        .section_foto img{
+            width: 40vw;
+        }
+
+        .section_recipe{
+            width: 60vw;
+            display: flex;
+            margin-top: 0;
+        }
+        h2{
+            padding-top: 0;
+            margin-top: 0;
+            margin-left: 30px;
+            margin-right: 30px;
+        }
+        .ingredience{
+            background-color: rgb(220, 227, 227);
+            font-size: 13px;
+            
+            margin-left: 20px;
+        }
+
+ 
+ 
